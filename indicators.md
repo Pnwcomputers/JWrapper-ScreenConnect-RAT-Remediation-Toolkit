@@ -620,7 +620,7 @@ This IOC set is published and cross-referenced on AlienVault OTX. Related pulses
 ---
 
 *All IOCs verified from live field incident data unless otherwise noted.*
-*Pacific Northwest Computers — jon@pnwcomputers.com | 360-624-7379*
+*Pacific Northwest Computers — pnwcomputers@pm.me | 360-624-7379*
 *Last updated: June 2026*
 *Contributions welcome — see CONTRIBUTE.md*
 ```

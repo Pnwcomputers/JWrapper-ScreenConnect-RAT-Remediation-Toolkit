@@ -15,7 +15,7 @@
 
 .NOTES
     Author  : Pacific Northwest Computers
-    Contact : support@pnwcomputers.com |  
+    Contact : pnwcomputers@pm.me |  
     Version : 2.5.1
     Updated : June 2026 -- added server-nix163ee578 relay sinkholing, 
               SideBySide user hive cleaning, Tracing registry key scrubbing.
@@ -82,7 +82,7 @@ Write-Host "  Malware Remediation Toolkit" -ForegroundColor DarkGray
 Write-Host ""
 Write-Host ("=" * 70) -ForegroundColor DarkCyan
 Write-Host "   PNWC Remediation Tool - JWrapper / ScreenConnect Intrusion  " -ForegroundColor Cyan
-Write-Host "   Pacific Northwest Computers  |  jon@pnwcomputers.com        " -ForegroundColor Gray
+Write-Host "   Pacific Northwest Computers  |  pnwcomputers@pm.me          " -ForegroundColor Gray
 Write-Host "   v2.5.1 -- SILENTCONNECT / Medusa IAB variant                  " -ForegroundColor DarkGray
 Write-Host ("=" * 70) -ForegroundColor DarkCyan
 Write-Host ""
@@ -654,16 +654,16 @@ $divider
 $divider
   Prepared by : Pacific Northwest Computers
   Phone       :  
-  Email       : support@pnwcomputers.com
+  Email       : pnwcomputers@pm.me
   Tool ver    : 2.5.1
 $divider
 
   ##############################################################
   ##                                                          ##
-  ##   PLEASE EMAIL THIS REPORT TO: support@pnwcomputers.com     ##
+  ##   PLEASE EMAIL THIS REPORT TO: pnwcomputers@pm.me           ##
   ##                                                          ##
   ##   Copy the entire contents of this file and email to:   ##
-  ##     support@pnwcomputers.com                                 ##
+  ##     pnwcomputers@pm.me                                       ##
   ##                                                          ##
   ##   Suggested subject line:                                ##
   ##     Remediation Report - $env:COMPUTERNAME                ##
@@ -796,7 +796,7 @@ $divider
   Pacific Northwest Computers
   Jon Pienkowski -- CompTIA A+ Certified
   Phone :  
-  Email : support@pnwcomputers.com
+  Email : pnwcomputers@pm.me
 
 $divider
 FULL REMEDIATION ACTION LOG
@@ -806,7 +806,7 @@ $($ActionLog | Out-String)
 
 $divider
   ##############################################################
-  ##   PLEASE EMAIL THIS REPORT TO: support@pnwcomputers.com     ##
+  ##   PLEASE EMAIL THIS REPORT TO: pnwcomputers@pm.me           ##
   ##   Subject: Remediation Report - $env:COMPUTERNAME        ##
   ##############################################################
 $divider
@@ -820,7 +820,7 @@ try {
     Write-Host ""
     Write-Host "  File  : $ReportFile" -ForegroundColor Cyan
     Write-Host ""
-    Write-Host "  *** PLEASE EMAIL THIS FILE TO support@pnwcomputers.com ***" -ForegroundColor Yellow
+    Write-Host "  *** PLEASE EMAIL THIS FILE TO pnwcomputers@pm.me ***" -ForegroundColor Yellow
     Write-Host "  Subject: Remediation Report - $env:COMPUTERNAME" -ForegroundColor Yellow
     Write-Host ("=" * 70) -ForegroundColor Green
     Write-Host ""

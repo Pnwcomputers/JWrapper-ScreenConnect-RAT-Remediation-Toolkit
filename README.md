@@ -280,5 +280,5 @@ This toolkit is provided as-is under the MIT License, without warranty of any ki
 ---
 
 *Pacific Northwest Computers — Vancouver, WA*
-*jon@pnwcomputers.com | 360-624-7379*
+*pnwcomputers@pm.me | 360-624-7379*
 *Last updated: June 2026 — reflects multi-victim field data and v2.5.1 enhancements*

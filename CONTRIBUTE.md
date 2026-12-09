@@ -114,4 +114,4 @@ By participating in this project, you agree to abide by standard open-source com
 ---
 
 *Pacific Northwest Computers — Vancouver, WA*
-*jon@pnwcomputers.com | 360-624-7379*
+*pnwcomputers@pm.me | 360-624-7379*

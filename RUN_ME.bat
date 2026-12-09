@@ -65,7 +65,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0system_check.ps1"
 echo.
 echo ================================================================
 echo   Scan complete. A report file has been saved to this folder.
-echo   ** EMAIL the report to  support@pnwcomputers.com **
+echo   ** EMAIL the report to  pnwcomputers@pm.me **
 echo   Run option [2] if threats were found and need to be removed.
 echo ================================================================
 pause
@@ -97,7 +97,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0fix.ps1"
 echo.
 echo ================================================================
 echo   Remediation complete. A report file has been saved.
-echo   ** EMAIL the report to  support@pnwcomputers.com **
+echo   ** EMAIL the report to  pnwcomputers@pm.me **
 echo   REBOOT this machine, then run option [1] to verify clean.
 echo ================================================================
 pause

@@ -7,14 +7,14 @@
     Non-destructive detection script. Makes NO changes to the system.
     Run this BEFORE Fix.ps1 to document what is present.
     Saves a timestamped report with all findings and instructs
-    the user to email it to jon@pnwcomputers.com.
+    the user to email it to pnwcomputers@pm.me.
 
     Covers both the original NSIS e-signature lure variant and the
     SILENTCONNECT VBScript variant of this campaign family.
 
 .NOTES
     Author  : Pacific Northwest Computers
-    Contact : jon@pnwcomputers.com | 360-624-7379
+    Contact : pnwcomputers@pm.me | 360-624-7379
     Version : 2.5.1
     Updated : June 2026 -- added server-nix163ee578 relay, memory command-line 
               detection, Tracing registry keys, removed false positives.
@@ -80,7 +80,7 @@ Write-Host "  Malware Detection Toolkit" -ForegroundColor DarkGray
 Write-Host ""
 Write-Host ("=" * 70) -ForegroundColor DarkCyan
 Write-Host "   PNWC Detection Tool - JWrapper / ScreenConnect Intrusion  " -ForegroundColor Cyan
-Write-Host "   Pacific Northwest Computers  |  jon@pnwcomputers.com        " -ForegroundColor Gray
+Write-Host "   Pacific Northwest Computers  |  pnwcomputers@pm.me          " -ForegroundColor Gray
 Write-Host "   v2.5.1 -- SILENTCONNECT / Medusa IAB variant                  " -ForegroundColor DarkGray
 Write-Host ("=" * 70) -ForegroundColor DarkCyan
 Write-Host ""
@@ -756,7 +756,7 @@ if ($CriticalHits -gt 0) {
     Write-Log ""
     Write-Log "  1. Do NOT use this machine for sensitive activity" "Yellow"
     Write-Log "  2. Run Fix.ps1 as Administrator to remove malware" "Yellow"
-    Write-Log "  3. Email the report file to jon@pnwcomputers.com" "Yellow"
+    Write-Log "  3. Email the report file to pnwcomputers@pm.me" "Yellow"
 } elseif ($FindingCount -gt 0) {
     Write-Log "  STATUS  : SUSPICIOUS ARTIFACTS PRESENT ($FindingCount findings)" "Yellow"
     Write-Log "  Run Fix.ps1 to clear remaining items, then email the report." "Yellow"
@@ -785,16 +785,16 @@ $divider
 $divider
   Prepared by : Pacific Northwest Computers
   Phone       : 360-624-7379
-  Email       : jon@pnwcomputers.com
+  Email       : pnwcomputers@pm.me
   Tool ver    : 2.5.1
 $divider
 
   ##############################################################
   ##                                                          ##
-  ##   PLEASE EMAIL THIS REPORT TO: jon@pnwcomputers.com     ##
+  ##   PLEASE EMAIL THIS REPORT TO: pnwcomputers@pm.me       ##
   ##                                                          ##
   ##   Copy the entire contents of this file and email to:   ##
-  ##     jon@pnwcomputers.com                                 ##
+  ##     pnwcomputers@pm.me                                   ##
   ##                                                          ##
   ##   Suggested subject line:                                ##
   ##     Malware Scan Report - $env:COMPUTERNAME              ##
@@ -907,7 +907,7 @@ $divider
   Pacific Northwest Computers
   Jon Pienkowski -- CompTIA A+ Certified
   Phone : 360-624-7379
-  Email : jon@pnwcomputers.com
+  Email : pnwcomputers@pm.me
 
 $divider
 FULL SCAN LOG (all sections including clean checks)
@@ -916,7 +916,7 @@ $divider
 $($ScreenLog | Out-String)
 
   ##############################################################
-  ##   PLEASE EMAIL THIS REPORT TO: jon@pnwcomputers.com     ##
+  ##   PLEASE EMAIL THIS REPORT TO: pnwcomputers@pm.me       ##
   ##   Subject: Malware Scan Report - $env:COMPUTERNAME        ##
   ##############################################################
 $divider
@@ -930,7 +930,7 @@ try {
     Write-Host ""
     Write-Host "  File  : $ReportFile" -ForegroundColor Cyan
     Write-Host ""
-    Write-Host "  *** PLEASE EMAIL THIS FILE TO jon@pnwcomputers.com ***" -ForegroundColor Yellow
+    Write-Host "  *** PLEASE EMAIL THIS FILE TO pnwcomputers@pm.me ***" -ForegroundColor Yellow
     Write-Host "  Subject: Malware Scan Report - $env:COMPUTERNAME" -ForegroundColor Yellow
     Write-Host ("=" * 70) -ForegroundColor Green
     Write-Host ""
