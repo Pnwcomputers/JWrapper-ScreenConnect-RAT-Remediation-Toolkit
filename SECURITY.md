@@ -24,7 +24,7 @@ This policy is for security flaws **in this toolkit**, for example:
 
 ## What this policy does not cover
 
-- **New indicators for the campaign** (hashes, C2 relays, paths, registry keys). Those are welcome as Issues or pull requests: see [CONTRIBUTE.md](CONTRIBUTE.md).
+- **New indicators for the campaign** (hashes, C2 relays, paths, registry keys). Those are welcome as Issues or pull requests: see [CONTRIBUTE.md](https://github.com/Pnwcomputers/JWrapper-ScreenConnect-RAT-Remediation-Toolkit/blob/main/CONTRIBUTE.md).
 - **Help with an active infection.** This is not an incident response line. If you think a machine is compromised, disconnect it from the network and contact your IT provider or incident responder.
 - Vulnerabilities in ConnectWise ScreenConnect, SimpleHelp or JWrapper themselves. Please report those to their vendors.
 
@@ -43,7 +43,7 @@ The toolkit is maintained by one person at Pacific Northwest Computers. Reports 
 - What happened, what you expected, and steps to reproduce on a test VM
 - The relevant part of the report or log, with hostnames, usernames and customer details removed
 
-**Do not send malware binaries, archives of samples, or live C2 addresses in clickable form.** Send SHA-256 hashes and defanged indicators only, as described in [CONTRIBUTE.md](CONTRIBUTE.md).
+**Do not send malware binaries, archives of samples, or live C2 addresses in clickable form.** Send SHA-256 hashes and defanged indicators only, as described in [CONTRIBUTE.md](https://github.com/Pnwcomputers/JWrapper-ScreenConnect-RAT-Remediation-Toolkit/blob/main/CONTRIBUTE.md).
 
 ## Disclosure
 
